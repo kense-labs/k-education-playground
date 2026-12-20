@@ -1,0 +1,8 @@
+{
+  "scope": "受限教学代码演练场执行沙箱，强制编译通过、步数燃料预算 (steps <= fuel) 与内存限额 (mem <= limit) 三重门禁。",
+  "domain": "编译态、燃料超限与内存超限共 16 组沙箱执行验证。",
+  "mutant": [
+    "    if steps > max_steps || mem_kb > max_mem_kb {",
+    "    if steps > max_steps {"
+  ]
+}
