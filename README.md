@@ -1,6 +1,6 @@
 # k-education-playground
 
-K1965 · 受限示例执行 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1965 · 受限示例执行 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 受限教学代码演练场执行沙箱，强制编译通过、步数燃料预算 (steps <= fuel) 与内存限额 (mem <= limit) 三重门禁。
 
@@ -11,7 +11,7 @@ K1965 · 受限示例执行 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_playground;`：
 
 ```sh
-k add kense-labs/k-education-playground --version "^0.1.0"
+k add kense-labs/k-education-playground --version "^0.1.1"
 k lock
 k audit
 ```
