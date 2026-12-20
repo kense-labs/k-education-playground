@@ -1,7 +1,7 @@
 namespace education_playground;
 
 import std;
-import .internal.core;
+import .internal.education_playground_core;
 
 struct SandboxRun {
     ok:        bool = false,
@@ -17,7 +17,7 @@ fn playground_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn run_example(compiled: bool, steps: i64, max_steps: i64, mem_kb: i64, max_mem_kb: i64) -> SandboxRun {
-    if !core::valid_limits(max_steps, max_mem_kb) || steps < 0 || mem_kb < 0 {
+    if !education_playground_core::valid_limits(max_steps, max_mem_kb) || steps < 0 || mem_kb < 0 {
         return SandboxRun { ok: false, rc: 1, .. };
     }
     if !compiled {

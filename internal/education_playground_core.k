@@ -1,4 +1,4 @@
-namespace core;
+namespace education_playground_core;
 
 import std;
 
