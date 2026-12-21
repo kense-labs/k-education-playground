@@ -9,14 +9,14 @@ struct SandboxRun {
     fuel_left: i64  = 0,
 }
 
-fn playground_diagnostic(rc: i64) -> const u8[:] {
+inline fn playground_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_sandbox_limits"; }
     if rc == 2 { return "example_compile_failed"; }
     return "sandbox_fuel_or_memory_exceeded";
 }
 
-fn run_example(compiled: bool, steps: i64, max_steps: i64, mem_kb: i64, max_mem_kb: i64) -> SandboxRun {
+inline fn run_example(compiled: bool, steps: i64, max_steps: i64, mem_kb: i64, max_mem_kb: i64) -> SandboxRun {
     if !education_playground_core::valid_limits(max_steps, max_mem_kb) || steps < 0 || mem_kb < 0 {
         return SandboxRun { ok: false, rc: 1, .. };
     }
